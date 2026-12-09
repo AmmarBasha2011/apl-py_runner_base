@@ -1,20 +1,20 @@
 {
-  "name": "py_runner_base",
-  "package": "py-runner-base",
-  "version": "1.0.0",
-  "title": "مكتبة py_runner_base — مكتبة py_runner_base للغة APL للغة APL",
-  "description": "مكتبة py_runner_base للغة APL. كلمات عربية للغة APL تلف حزمة py_runner_base.",
-  "entry": "py_runner_base_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-runner-base"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_runner_base"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_runner_base"
+ "name": "py_runner_base",
+ "package": "py-runner-base",
+ "version": "1.0.0",
+ "title": "مكتبة py_runner_base للغة APL",
+ "description": "مكتبة py_runner_base للغة APL. كلمات عربية للغة APL تلف حزمة py_runner_base.",
+ "entry": "py_runner_base_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-runner-base"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_runner_base"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_runner_base"
 }
