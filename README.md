@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة py_runner_base للغة APL
 
 مكتبة py_runner_base للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py_runner_base`.
